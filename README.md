@@ -255,8 +255,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - 💼 Network Engineer & Backend Developer
 - 🔗 LinkedIn: [linkedin.com/in/dandi-sugiarto](https://www.linkedin.com/in/dandi-s-66b375116/)
-- 💻 GitHub: [@dandidx](https://github.com/dandidx)
-- 🌐 Portfolio: [dandidx.com](https://dandidx.com)
+- 💻 GitHub: [@danday-git](https://github.com/danday-git)
+- 🌐 Portfolio: [portofoliodandi.my.id](https://portofoliodandi.my.id)
 
 ## 🙏 Acknowledgments
 
